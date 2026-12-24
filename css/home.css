@@ -23,7 +23,7 @@
   font-size: var(--text-caption);
   letter-spacing: var(--tracking-widest);
   text-transform: uppercase;
-  color: var(--color-accent-brass);
+  color: var(--color-accent-brass-ink);
   margin-bottom: var(--space-16);
 }
 
@@ -58,7 +58,6 @@
 .hp-hero__grain {
   position: absolute;
   inset: 0;
-  background-image: url('/assets/images/textures/material-grain.png');
   background-size: 200px 200px;
   opacity: 0.04;
   pointer-events: none;
@@ -209,7 +208,7 @@
 .hm-hub-ring--outer {
   stroke: rgba(201,162,78,0.25);
   stroke-width: 1;
-  animation: hm-hub-pulse 4s ease-in-out infinite;
+  animation: hm-hub-pulse 4s ease-in-out 1; /* stops within 5s (WCAG 2.2.2) */
   /* no transform-box/transform-origin — pulse is opacity only now */
 }
 
@@ -361,7 +360,7 @@
   margin-top: var(--space-12);
   font-size: var(--text-body);
   font-weight: 600;
-  color: var(--color-accent-brass);
+  color: var(--color-accent-brass-ink);
   text-decoration: none;
   transition: color var(--duration-fast) var(--ease-default);
 }
@@ -442,7 +441,7 @@
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: var(--tracking-wider);
-  color: var(--color-accent-brass);
+  color: var(--color-accent-brass-ink);
   width: 2.5rem;
   flex-shrink: 0;
   padding-top: 0.25rem;
@@ -499,7 +498,6 @@
 .hp-process__grain {
   position: absolute;
   inset: 0;
-  background-image: url('/assets/images/textures/material-grain.png');
   background-size: 200px 200px;
   opacity: 0.04;
   pointer-events: none;
@@ -742,7 +740,7 @@
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.04em;
-  color: var(--color-accent-brass);
+  color: var(--color-accent-brass-ink);
   width: 1.875rem;
   height: 1.875rem;
   border-radius: 50%;
@@ -828,7 +826,7 @@
   transition: color var(--duration-fast) var(--ease-default);
 }
 .hp-faq .faq-item__q:hover,
-.hp-faq .faq-item__q[aria-expanded="true"] { color: var(--color-accent-brass); }
+.hp-faq .faq-item__q[aria-expanded="true"] { color: var(--color-accent-brass-ink); }
 
 .hp-faq .faq-item__q:focus-visible {
   outline: 2px solid var(--color-accent-brass);
@@ -901,7 +899,6 @@
 .hp-cta__grain {
   position: absolute;
   inset: 0;
-  background-image: url('/assets/images/textures/material-grain.png');
   background-size: 200px 200px;
   opacity: 0.04;
   pointer-events: none;
@@ -964,3 +961,23 @@
   .hm-hub-ring--outer{ animation: none; }
   .hm-traveler       { display: none; }
 }
+
+/* ─── HEADLINE AND HERO SIZING: keep the actions on the first screen ─── */
+.hp-hero__title { font-size: clamp(1.875rem, 8vw, 2.75rem); font-weight: 700; text-wrap: balance; margin-bottom: var(--space-24); }
+.hp-hero__eyebrow { margin-bottom: var(--space-24); }
+.hp-hero__sub { margin-bottom: var(--space-32); }
+.hp-hero__actions { margin-bottom: var(--space-32); }
+.hp-hero__container { padding-top: calc(var(--nav-height) + var(--space-32)); }
+@media (min-width: 1024px) {
+  .hp-hero__layout { grid-template-columns: 7fr 5fr; }
+  .hp-hero__content { max-width: 44rem; }
+  .hp-hero__title { font-size: clamp(2.25rem, 3.3vw, 3rem); }
+  .hp-hero__container { padding-top: calc(var(--nav-height) + var(--space-48)); padding-bottom: var(--space-64); }
+}
+.hp-challenge__title, .hp-services__title, .hp-process__title,
+.hp-markets__title, .hp-verify__title, .hp-faq__title { font-size: clamp(1.5rem, 2.8vw, 2.375rem); }
+.hp-cta__inner { max-width: 52rem; }
+.hp-cta__title { font-size: clamp(1.875rem, 3.8vw, 3.25rem); }
+
+/* Let the proof strip show on the first screen instead of empty space */
+.hp-hero { min-height: 0; }

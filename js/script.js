@@ -232,16 +232,29 @@
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 
-  /* ── 7. CONTACT FORM SUCCESS STATE ───────────────────────── */
+  /* ── 7. CONTACT FORM: redirect target and supplier variant ─ */
 
-  const formSuccess  = document.getElementById('form-success');
-  const contactForm  = document.querySelector('.contact-form');
+  const form = document.getElementById('brief');
+  if (form) {
+    const supplier = new URLSearchParams(window.location.search).get('type') === 'supplier';
+    const field = name => form.querySelector('[name="' + name + '"]');
 
-  if (formSuccess && contactForm) {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('sent') === '1') {
-      contactForm.hidden = true;
-      formSuccess.hidden = false;
+    // Return to whichever domain the site is being served from
+    field('_next').value = window.location.origin + '/thank-you';
+
+    if (supplier) {
+      const text = (sel, value) => { const el = document.querySelector(sel); if (el) el.textContent = value; };
+      text('.contact-hub__intro .hero__title', 'Tell us about your factory.');
+      text('.contact-hub__intro .hero__sub', 'Send your product range and production capability. We will tell you whether it fits current buyer demand.');
+      text('.contact-form__title', 'Apply as a supplier partner');
+      text('label[for="message"]', 'Your factory *');
+      text('.form-submit', 'Send application');
+      field('Sourcing Brief').name = 'About the factory';
+      document.getElementById('message').placeholder = 'What do you produce, what is your monthly capacity, and which certifications do you hold?';
+      field('_subject').value = 'New supplier application — Journey Trades';
+      const size = document.getElementById('volume');
+      size.disabled = true;
+      size.closest('.form-row').hidden = true;
     }
   }
 

@@ -8,7 +8,7 @@
   <title>Contact Journey Trades — Send Your Sourcing Brief</title>
   <meta name="description" content="Tell Journey Trades what you're sourcing. Reach us by WhatsApp, email, or phone — based in Sargodha, Punjab, Pakistan. We respond within one business day.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://journeytrades.com/contact">
+  <link rel="canonical" href="https://journey-trades-pi.vercel.app/contact">
 
   <link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
@@ -121,47 +121,48 @@
             </div>
           </div>
 
-          <form class="contact-form" action="https://formsubmit.co/journeytradesbusiness@gmail.com" method="POST">
+          <form class="contact-form" id="brief" action="https://formsubmit.co/journeytradesbusiness@gmail.com" method="POST">
 
             <h2 class="contact-form__title">Send a sourcing brief</h2>
-            <p class="contact-form__sub">The more specific you are, the faster we can come back with a useful answer.</p>
+            <p class="contact-form__sub">The more specific you are, the faster we can come back with a useful answer. Fields marked * are required.</p>
 
             <input type="hidden" name="_subject" value="New Sourcing Brief — Journey Trades">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="https://journeytrades.com/contact?sent=1">
-            <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="_next" value="https://journey-trades-pi.vercel.app/thank-you">
+            <input type="text" name="_honey" class="form-honeypot" aria-hidden="true" tabindex="-1" autocomplete="off">
 
             <div class="form-row form-row--2">
               <div class="form-field">
-                <label class="form-label" for="name">Full Name</label>
+                <label class="form-label" for="name">Full Name <span aria-hidden="true">*</span></label>
                 <input class="form-input" type="text" id="name" name="Name" required autocomplete="name">
               </div>
               <div class="form-field">
-                <label class="form-label" for="company">Company</label>
+                <label class="form-label" for="company">Company <span class="form-optional">(optional)</span></label>
                 <input class="form-input" type="text" id="company" name="Company" autocomplete="organization">
               </div>
             </div>
 
             <div class="form-row form-row--2">
               <div class="form-field">
-                <label class="form-label" for="email">Email</label>
+                <label class="form-label" for="email">Email <span aria-hidden="true">*</span></label>
                 <input class="form-input" type="email" id="email" name="Email" required autocomplete="email">
               </div>
               <div class="form-field">
-                <label class="form-label" for="whatsapp">WhatsApp / Phone</label>
+                <label class="form-label" for="whatsapp">WhatsApp / Phone <span class="form-optional">(optional)</span></label>
                 <input class="form-input" type="tel" id="whatsapp" name="WhatsApp or Phone" autocomplete="tel">
               </div>
             </div>
 
             <div class="form-row form-row--2">
               <div class="form-field">
-                <label class="form-label" for="country">Country</label>
+                <label class="form-label" for="country">Country <span class="form-optional">(optional)</span></label>
                 <input class="form-input" type="text" id="country" name="Country" autocomplete="country-name">
               </div>
               <div class="form-field">
-                <label class="form-label" for="category">Product Category</label>
+                <label class="form-label" for="category">Product Category <span class="form-optional">(optional)</span></label>
                 <select class="form-select" id="category" name="Product Category">
+                  <option value="">Choose…</option>
                   <option value="Towels &amp; bath linen">Towels &amp; bath linen</option>
                   <option value="Bed linen &amp; sheeting">Bed linen &amp; sheeting</option>
                   <option value="Woven fabric">Woven fabric</option>
@@ -174,8 +175,9 @@
 
             <div class="form-row">
               <div class="form-field">
-                <label class="form-label" for="volume">Approximate Order Size</label>
+                <label class="form-label" for="volume">Approximate Order Size <span class="form-optional">(optional)</span></label>
                 <select class="form-select" id="volume" name="Approximate Order Size">
+                  <option value="">Choose…</option>
                   <option value="Sample / trial order">Sample / trial order</option>
                   <option value="Under $25,000">Under $25,000</option>
                   <option value="$25,000 – $100,000">$25,000 – $100,000</option>
@@ -188,7 +190,7 @@
 
             <div class="form-row">
               <div class="form-field">
-                <label class="form-label" for="message">Your Sourcing Brief</label>
+                <label class="form-label" for="message">Your Sourcing Brief <span aria-hidden="true">*</span></label>
                 <textarea class="form-textarea" id="message" name="Sourcing Brief" required placeholder="What are you sourcing, and where (if anywhere) are you currently sourcing it from?"></textarea>
               </div>
             </div>
@@ -205,11 +207,6 @@
             </p>
 
           </form>
-
-          <div id="form-success" hidden>
-            <p class="contact-form__sub">Your sourcing brief has been sent. We'll be in touch within one business day.</p>
-            <a href="/contact" class="btn btn--brass">Send Another Brief</a>
-          </div>
 
         </div>
       </div>
@@ -288,5 +285,7 @@
   <script src="/js/script.js" defer></script>
 
 
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

@@ -173,19 +173,19 @@
 
 /* ── SVG map elements ── */
 .hm-land {
-  fill: rgba(220,215,202,0.09);
-  stroke: rgba(220,215,202,0.22);
+  fill: rgba(201,162,78,0.09);
+  stroke: rgba(201,162,78,0.22);
   stroke-width: 0.8;
 }
 
 .hm-land--pk {
-  fill: rgba(220,215,202,0.2);
-  stroke: rgba(220,215,202,0.45);
+  fill: rgba(201,162,78,0.2);
+  stroke: rgba(201,162,78,0.45);
 }
 
 .hm-route {
   fill: none;
-  stroke: rgba(220,215,202,0.5);
+  stroke: rgba(201,162,78,0.5);
   stroke-width: 1.2;
   stroke-linecap: round;
   stroke-dasharray: 900;
@@ -206,7 +206,7 @@
 .hm-hub-ring { fill: none; }
 
 .hm-hub-ring--outer {
-  stroke: rgba(220,215,202,0.25);
+  stroke: rgba(201,162,78,0.25);
   stroke-width: 1;
   animation: hm-hub-pulse 4s ease-in-out 1; /* stops within 5s (WCAG 2.2.2) */
   /* no transform-box/transform-origin — pulse is opacity only now */
@@ -220,7 +220,7 @@
 }
 
 .hm-hub-ring--inner {
-  stroke: rgba(220,215,202,0.5);
+  stroke: rgba(201,162,78,0.5);
   stroke-width: 1.2;
 }
 
@@ -434,7 +434,7 @@
   border-top: 1px solid var(--color-border);
   transition: background var(--duration-fast) var(--ease-default);
 }
-.hp-svc:hover { background: rgba(34,52,107,0.03); }
+.hp-svc:hover { background: rgba(166,124,34,0.03); }
 
 .hp-svc__num {
   font-family: var(--font-mono);
@@ -537,8 +537,8 @@
     background: linear-gradient(
       to right,
       transparent,
-      rgba(220,215,202,0.3) 5%,
-      rgba(220,215,202,0.3) 95%,
+      rgba(201,162,78,0.3) 5%,
+      rgba(201,162,78,0.3) 95%,
       transparent
     );
     pointer-events: none;
@@ -555,7 +555,7 @@
   height: 2.5rem;
   border-radius: 50%;
   background: var(--color-surface-dark);
-  border: 1.5px solid rgba(220,215,202,0.5);
+  border: 1.5px solid rgba(201,162,78,0.5);
   font-family: var(--font-mono);
   font-size: var(--text-caption);
   font-weight: 500;
@@ -732,7 +732,7 @@
   top: 2.25rem;
   bottom: 0;
   width: 1px;
-  background: rgba(34,52,107,0.2);
+  background: rgba(166,124,34,0.2);
 }
 
 .hp-vstep__num {
@@ -744,7 +744,7 @@
   width: 1.875rem;
   height: 1.875rem;
   border-radius: 50%;
-  border: 1.5px solid rgba(34,52,107,0.4);
+  border: 1.5px solid rgba(166,124,34,0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -943,7 +943,7 @@
 }
 
 .hp-cta__email {
-  color: var(--color-accent-brass-light); /* was: rgba(220,215,202,0.7) ~3.5:1 → solid #C9A24E ~7.9:1 */
+  color: var(--color-accent-brass-light); /* was: rgba(201,162,78,0.7) ~3.5:1 → solid #C9A24E ~7.9:1 */
   transition: color var(--duration-fast) var(--ease-default);
 }
 .hp-cta__email:hover { color: var(--color-text-on-dark-strong); }

@@ -33,3 +33,9 @@ h1,h2,h3,.nav__wordmark{font-stretch:118%}
 .weave--red{background-image:url(../assets/images/weave-red.jpg)}
 .weave-progress{position:fixed;left:0;top:0;width:0;height:10px;z-index:10000;pointer-events:none;background:url(../assets/images/weave-indigo.jpg) repeat-x 0 50%/auto 60px}
 .page-header .btn{background:#DCD7CA;border-color:#DCD7CA;color:#14181F}
+.dyed .weave{background-color:var(--dye);background-blend-mode:luminosity}
+.dyed .nav .nav__cta,.dyed .form-submit{background:var(--dye);border-color:var(--dye)}
+html,body,main{overflow:visible!important;overflow-x:clip!important}
+.nav.is-scrolled .nav__link,.nav.is-scrolled .nav__wordmark,.nav.is-scrolled .nav__mark{color:var(--color-text-primary)}
+.nav.is-scrolled .nav__toggle-bar{background:var(--color-text-primary)}
+.page-header,.contact-hub{background:radial-gradient(ellipse at 80% 10%,color-mix(in srgb,var(--dye,#3a4f8a) 65%,#0d1324),#0d1324 75%)}

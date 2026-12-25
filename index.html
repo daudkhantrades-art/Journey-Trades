@@ -37,6 +37,7 @@
   <link rel="stylesheet" href="css/home.css">
   <link rel="stylesheet" href="css/spec.css">
   <link rel="stylesheet" href="css/magic.css">
+  <link rel="stylesheet" href="css/journey.css">
 </head>
 <body>
 
@@ -89,39 +90,21 @@
   <main id="main-content" tabindex="-1">
 
     <!-- ═══════════════ HERO ═══════════════ -->
-    <section class="hp-hero" aria-labelledby="hp-hero-heading">
-      <div class="hp-hero__grain" aria-hidden="true"></div>
-
-      <div class="container hp-hero__container">
-        <div class="hp-hero__layout">
-
-          <div class="hp-hero__content">
-            <div class="hp-hero__eyebrow">
-              <span class="hp-hero__eyebrow-text">Pakistan Textiles · Sourcing &amp; Supplier Development</span>
-            </div>
-
-            <h1 class="hp-hero__title" id="hp-hero-heading">
-              Your sourcing office on the ground <em>in&nbsp;Pakistan.</em>
-            </h1>
-
-            <p class="hp-hero__sub">
-              Our team visits every supplier in person, tests samples, and helps you finalise the right manufacturer, so you can source from Pakistan without flying out or gambling on a cold contact.
-            </p>
-
-            <div class="hp-hero__actions">
-              <a href="/contact#brief" class="btn btn--primary-dark">Send Us Your Brief</a>
-              <a href="/services" class="btn btn--outline-dark">See How It Works</a>
-            </div>
-          </div>
-
-          <div class="hp-hero__visual">
-<canvas id="cloth" role="img" aria-label="Indigo twill with a red selvedge, hanging from a rail"></canvas>
-<p class="cloth-note">Go on, pull the cloth.</p>
-</div>
-
-        </div>
-      </div>
-    </section>
+    <section class="loom" id="stage">
+  <div class="view"><canvas aria-label="Cloth hanging from a rail. Move your pointer through it."></canvas></div>
+  <div class="cord" aria-hidden="true"></div>
+  <button class="bead" type="button">Pull me</button>
+  <div class="loom__copy"><h1><span>Your</span> <span>sourcing</span> <span>office</span> <span>on</span> <span>the</span> <span>ground</span> <span>in</span> <span>Pakistan.</span></h1><p>Choose a product, then drag the weight. Watch how the cloth behaves.</p></div>
+  <div class="loom__panel">
+    <div><button type="button" data-kind="towel" aria-pressed="true">Towel</button> <button type="button" data-kind="linen" aria-pressed="false">Bed linen</button></div>
+    <input type="range" aria-label="Fabric weight in GSM" min="300" max="700" step="10" value="500">
+    <output></output>
+    <div class="dyes" role="group" aria-label="Dye colour"><button type="button" data-dye="0" style="background:#F1E8D4" aria-label="Natural" title="Natural"></button><button type="button" data-dye="1" style="background:#22346B" aria-label="Indigo" title="Indigo"></button><button type="button" data-dye="2" style="background:#93302A" aria-label="Madder" title="Madder"></button><button type="button" data-dye="3" style="background:#4C5A32" aria-label="Olive" title="Olive"></button><button type="button" data-dye="4" style="background:#33363E" aria-label="Charcoal" title="Charcoal"></button></div>
+    <a class="send" href="contact.html#brief">Send this spec</a>
+  </div>
+  <a class="loom__skip" href="#services-start">Skip to services</a>
+</section>
+<div class="ride" id="ride"><div class="ride__view"><p class="tag"></p><p class="stamp2" aria-hidden="true">PASS / FAIL</p></div><div class="chs"><div class="ch"><h2>We find mills that can make it</h2><p>We shortlist manufacturers that match your product, quantity and weight, and visit them before you’re introduced.</p></div><div class="ch"><h2>A sample comes first</h2><p>We brief the factory, track the timeline and check the sample before it reaches you.</p></div><div class="ch"><h2>Then we look closer</h2><p>Weight, weave and finish are checked against your specification.</p></div><div class="ch"><h2>You get a clear answer</h2><p>Photos and a written assessment, so the decision is yours.</p></div></div></div>
 
 
     <!-- ═══════════════ PROOF STRIP ═══════════════ -->
@@ -153,7 +136,22 @@
 
 
     <!-- ═══════════════ CHALLENGE ═══════════════ -->
-    <section class="hp-challenge" aria-labelledby="hp-challenge-heading">
+    <section class="pack" id="pack">
+  <h2>Seal it and send it</h2>
+  <p>Your choices are on the label. Add who you are and how many you need.</p>
+  <div class="box">
+    <div class="fold" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="flap flap--l" aria-hidden="true"></div><div class="flap flap--r" aria-hidden="true"></div>
+    <div class="tape" aria-hidden="true">JOURNEY TRADES</div>
+    <form class="label" action="https://formsubmit.co/journeytradesbusiness@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Sourcing Brief — Journey Trades"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://journey-trades-pi.vercel.app/thank-you"><input type="hidden" name="Sourcing Brief" value=""><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <p>To: Journey Trades, Sargodha<b data-out></b></p>
+      <label>Your name<input name="Name" required autocomplete="name"></label><label>Email<input type="email" name="Email" required autocomplete="email"></label><label>How many?<input name="Approximate Order Size" placeholder="e.g. 3,000 pieces"></label><label>Anything else?<input name="Notes"></label><button type="submit">Seal and send</button>
+      <p role="status"></p>
+    </form>
+  </div>
+</section>
+<section class="hp-challenge" aria-labelledby="hp-challenge-heading">
       <div class="container">
         <div class="hp-challenge__layout">
 
@@ -188,7 +186,7 @@
 
 
     <!-- ═══════════════ SERVICES ═══════════════ -->
-    <section class="hp-services" aria-labelledby="hp-services-heading">
+    <section id="services-start" class="hp-services" aria-labelledby="hp-services-heading">
       <div class="container">
 
         <div class="hp-services__header">
@@ -602,5 +600,8 @@
   <script defer src="/_vercel/insights/script.js"></script>
   <script src="js/fabric.js" defer></script>
   <script src="js/magic.js" defer></script>
+  <script src="js/vendor/three.min.js" defer></script>
+  <script src="js/journey.js" defer></script>
+  <script src="js/pack.js" defer></script>
 </body>
 </html>

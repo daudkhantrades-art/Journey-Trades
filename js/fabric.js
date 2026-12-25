@@ -1,3 +1,14 @@
+window.jtDye = function (hex) {
+  var r = document.documentElement, st = r.style;
+  r.classList.toggle('dyed', !!hex);
+  ['--dye', '--color-accent-green', '--color-accent-brass-ink', '--color-surface-mid'].forEach(function (v) {
+    if (hex) st.setProperty(v, hex); else st.removeProperty(v);
+  });
+  if (hex) st.setProperty('--color-surface-dark', 'color-mix(in srgb, ' + hex + ' 60%, #000)');
+  else st.removeProperty('--color-surface-dark');
+  try { sessionStorage.setItem('jt-dye', hex || ''); } catch (e) {}
+};
+try { jtDye(sessionStorage.getItem('jt-dye')); } catch (e) {}
 /* Fabric dividers and rolling scroll bar */
 (function () {
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;

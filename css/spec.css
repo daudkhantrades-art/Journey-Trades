@@ -28,7 +28,8 @@ h1,h2,h3,.nav__wordmark{font-stretch:118%}
 .shot-note{margin-top:8px;font-size:var(--text-caption);color:var(--color-text-secondary)}
 .weave{height:clamp(44px,6vw,80px);background-repeat:repeat-x;background-position:0 50%;background-size:auto 240px}
 .weave--big{height:clamp(140px,22vw,320px);background-size:auto 100%}
-.weave--natural{background-image:url(/assets/images/weave-natural.jpg)}
-.weave--indigo{background-image:url(/assets/images/weave-indigo.jpg)}
-.weave--red{background-image:url(/assets/images/weave-red.jpg)}
-.weave-progress{position:fixed;left:0;top:0;width:0;height:10px;z-index:10000;pointer-events:none;background:url(/assets/images/weave-indigo.jpg) repeat-x 0 50%/auto 60px}
+.weave--natural{background-image:url(../assets/images/weave-natural.jpg)}
+.weave--indigo{background-image:url(../assets/images/weave-indigo.jpg)}
+.weave--red{background-image:url(../assets/images/weave-red.jpg)}
+.weave-progress{position:fixed;left:0;top:0;width:0;height:10px;z-index:10000;pointer-events:none;background:url(../assets/images/weave-indigo.jpg) repeat-x 0 50%/auto 60px}
+.page-header .btn{background:#DCD7CA;border-color:#DCD7CA;color:#14181F}

@@ -88,7 +88,7 @@
   position: absolute; inset: 0;
   background: radial-gradient(
     ellipse 60% 50% at 82% 30%,
-    rgba(34,52,107,0.14) 0%, transparent 70%
+    rgba(166,124,34,0.14) 0%, transparent 70%
   );
   pointer-events: none;
 }
@@ -119,14 +119,14 @@
 
 /* Network diagram nodes */
 .netmap__line {
-  stroke: rgba(220,215,202,0.35);
+  stroke: rgba(201,162,78,0.35);
   stroke-width: 1.5;
   stroke-dasharray: 4 5;
   fill: none;
 }
 .netmap__hub-ring {
   fill: none;
-  stroke: rgba(220,215,202,0.4);
+  stroke: rgba(201,162,78,0.4);
   stroke-width: 1;
 }
 .netmap__hub {
@@ -148,7 +148,7 @@
 }
 .netmap__node {
   fill: var(--color-surface-mid);
-  stroke: rgba(220,215,202,0.5);
+  stroke: rgba(201,162,78,0.5);
   stroke-width: 1.25;
 }
 .netmap__node-flag {
@@ -175,8 +175,8 @@
   display: flex; align-items: flex-start; gap: var(--space-12);
   margin-top: var(--space-32);
   padding: var(--space-16) var(--space-20);
-  background-color: rgba(220,215,202,0.08);
-  border: 1px solid rgba(220,215,202,0.25);
+  background-color: rgba(201,162,78,0.08);
+  border: 1px solid rgba(201,162,78,0.25);
   max-width: 36rem;
 }
 .hero__risk-icon { flex-shrink: 0; font-size: 1.1rem; line-height: 1.5; }
@@ -423,7 +423,7 @@
   position: absolute; inset: 0;
   background: radial-gradient(
     ellipse 80% 60% at 50% 100%,
-    rgba(34,52,107,0.07) 0%, transparent 70%
+    rgba(166,124,34,0.07) 0%, transparent 70%
   );
   pointer-events: none;
 }
@@ -443,7 +443,7 @@
   text-decoration: none;
   transition: border-color var(--duration-fast) var(--ease-default), background-color var(--duration-fast) var(--ease-default);
 }
-.contact-channel:hover { border-color: var(--color-accent-brass); background-color: rgba(34,52,107,0.06); }
+.contact-channel:hover { border-color: var(--color-accent-brass); background-color: rgba(166,124,34,0.06); }
 .contact-channel__icon {
   width: 2rem; height: 2rem; flex-shrink: 0;
   display: flex; align-items: center; justify-content: center;

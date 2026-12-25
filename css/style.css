@@ -29,23 +29,23 @@
 :root {
 
   /* ── EVOLVED PALETTE ── */
-  --color-bg-primary:         #F6F7F5;
-  --color-bg-alt:             #ECEAE3;
-  --color-surface-dark:       #1A2750;
-  --color-surface-mid:        #22346B;
-  --color-text-primary:       #14181F;
-  --color-text-secondary:     #4E535E;
+  --color-bg-primary:         #F2F0EB;
+  --color-bg-alt:             #E6E3DC;
+  --color-surface-dark:       #111110;
+  --color-surface-mid:        #1E1E1C;
+  --color-text-primary:       #0E0E0C;
+  --color-text-secondary:     #5C5A56;
   --color-text-on-dark:       #E8E6E0;
   --color-text-on-dark-strong:#F0EDE6;
-  --color-text-muted-on-dark: #B4BACB;
-  --color-accent-brass:       #B3362B;
-  --color-accent-brass-light: #DCD7CA;
-  --color-accent-brass-ink:   #22346B; /* brass for small text on light backgrounds */
-  --color-accent-green:       #22346B;
-  --color-border:             #CFCBC0;
-  --color-border-strong:      #9D998E;
-  --color-border-dark:        #33436F;
-  --color-border-dark-strong: #4A5A87;
+  --color-text-muted-on-dark: #94928C;
+  --color-accent-brass:       #A67C22;
+  --color-accent-brass-light: #C9A24E;
+  --color-accent-brass-ink:   #755711; /* brass for small text on light backgrounds */
+  --color-accent-green:       #2C4A38;
+  --color-border:             #C8C5BC;
+  --color-border-strong:      #A8A59C;
+  --color-border-dark:        #2A2A28;
+  --color-border-dark-strong: #3A3A37;
 
   /* ── SPACING — 8px base unit ── */
   --space-4:    0.25rem;
@@ -77,9 +77,9 @@
   --container-padding: var(--space-20);
 
   /* ── TYPOGRAPHY — FAMILIES ── */
-  --font-display: 'Archivo', system-ui, sans-serif;
-  --font-body:    'Archivo', system-ui, sans-serif;
-  --font-mono:    'Archivo', system-ui, sans-serif;
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Mono', 'Courier New', monospace;
 
   /* ── TYPOGRAPHY — EVOLVED FLUID SCALE ── */
   --text-label:    clamp(0.625rem,  1.40vw, 0.6875rem);
@@ -471,7 +471,7 @@ em     { font-style: italic; }
 
 .nav.is-scrolled {
   /* no backdrop-filter: it would trap the fixed mobile menu inside the 72px bar */
-  background:              rgba(26,39,80, 0.97);
+  background:              rgba(18, 17, 16, 0.97);
   border-bottom-color:     var(--color-border-dark-strong);
 }
 
@@ -743,9 +743,9 @@ main { padding-top: var(--nav-height); }
   background:
     linear-gradient(
       to top,
-      rgba(26,39,80, 0.92) 0%,
-      rgba(26,39,80, 0.55) 40%,
-      rgba(26,39,80, 0.18) 100%
+      rgba(10, 10, 9, 0.92) 0%,
+      rgba(10, 10, 9, 0.55) 40%,
+      rgba(10, 10, 9, 0.18) 100%
     );
 }
 
@@ -755,7 +755,7 @@ main { padding-top: var(--nav-height); }
   position: absolute; inset: 0;
   background: linear-gradient(
     to right,
-    rgba(26,39,80, 0.40) 0%,
+    rgba(10, 10, 9, 0.40) 0%,
     transparent 60%
   );
 }
@@ -1078,8 +1078,8 @@ main { padding-top: var(--nav-height); }
   display: inline-block;
   margin-top: var(--space-12);
   padding: var(--space-4) var(--space-12);
-  background-color: rgba(34,52,107,0.12);
-  border: 1px solid rgba(34,52,107,0.25);
+  background-color: rgba(166,124,34,0.12);
+  border: 1px solid rgba(166,124,34,0.25);
   font-size: var(--text-label);
   color: var(--color-accent-brass-light);
   letter-spacing: var(--tracking-wide);
@@ -1333,7 +1333,7 @@ main { padding-top: var(--nav-height); }
   position: absolute; inset: 0;
   background: radial-gradient(
     ellipse 80% 60% at 50% 100%,
-    rgba(34,52,107,0.07) 0%,
+    rgba(166,124,34,0.07) 0%,
     transparent 70%
   );
   pointer-events: none;

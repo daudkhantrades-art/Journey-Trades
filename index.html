@@ -29,22 +29,24 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
   <link rel="canonical" href="https://journey-trades-pi.vercel.app/">
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/spec.css">
-  <link rel="stylesheet" href="css/magic.css">
-  <link rel="stylesheet" href="css/journey.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/loom.css">
 </head>
 <body>
+<div class="selvedge" aria-hidden="true"><div class="selvedge__fill"></div><div class="shuttle"></div></div>
 
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header role="banner">
-    <nav class="nav nav--over-dark" id="site-nav" aria-label="Main navigation">
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
       <div class="nav__inner container">
 
         <a href="/" class="nav__brand" aria-label="Journey Trades — Home">
@@ -88,448 +90,105 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-
-    <!-- ═══════════════ HERO ═══════════════ -->
-    <section class="loom" id="stage">
-  <div class="view"><canvas aria-label="Cloth hanging from a rail. Move your pointer through it."></canvas></div>
-  <div class="cord" aria-hidden="true"></div>
-  <button class="bead" type="button">Pull me</button>
-  <div class="loom__copy"><h1><span>Your</span> <span>sourcing</span> <span>office</span> <span>on</span> <span>the</span> <span>ground</span> <span>in</span> <span>Pakistan.</span></h1><p>Choose a product, then drag the weight. Watch how the cloth behaves.</p></div>
-  <div class="loom__panel">
-    <div><button type="button" data-kind="towel" aria-pressed="true">Towel</button> <button type="button" data-kind="linen" aria-pressed="false">Bed linen</button></div>
-    <input type="range" aria-label="Fabric weight in GSM" min="300" max="700" step="10" value="500">
-    <output></output>
-    <div class="dyes" role="group" aria-label="Dye colour"><button type="button" data-dye="0" style="background:#F1E8D4" aria-label="Natural" title="Natural"></button><button type="button" data-dye="1" style="background:#22346B" aria-label="Indigo" title="Indigo"></button><button type="button" data-dye="2" style="background:#93302A" aria-label="Madder" title="Madder"></button><button type="button" data-dye="3" style="background:#4C5A32" aria-label="Olive" title="Olive"></button><button type="button" data-dye="4" style="background:#33363E" aria-label="Charcoal" title="Charcoal"></button></div>
-    <a class="send" href="contact.html#brief">Send this spec</a>
-  </div>
-  <a class="loom__skip" href="#services-start">Skip to services</a>
-</section>
-<div class="ride" id="ride"><div class="ride__view"><p class="tag"></p><p class="stamp2" aria-hidden="true">PASS / FAIL</p></div><div class="chs"><div class="ch"><h2>We find mills that can make it</h2><p>We shortlist manufacturers that match your product, quantity and weight, and visit them before you’re introduced.</p></div><div class="ch"><h2>A sample comes first</h2><p>We brief the factory, track the timeline and check the sample before it reaches you.</p></div><div class="ch"><h2>Then we look closer</h2><p>Weight, weave and finish are checked against your specification.</p></div><div class="ch"><h2>You get a clear answer</h2><p>Photos and a written assessment, so the decision is yours.</p></div></div></div>
-
-
-    <!-- ═══════════════ PROOF STRIP ═══════════════ -->
-    <div class="hp-strip" aria-label="Key facts about Journey Trades">
-      <div class="container">
-        <dl class="hp-strip__grid">
-          <div class="hp-strip__item">
-            <dt class="hp-strip__label">Location</dt>
-            <dd class="hp-strip__value">Sargodha, Punjab, Pakistan</dd>
-          </div>
-          <div class="hp-strip__divider" aria-hidden="true"></div>
-          <div class="hp-strip__item">
-            <dt class="hp-strip__label">Industry Focus</dt>
-            <dd class="hp-strip__value">Textiles &amp; Home Textiles</dd>
-          </div>
-          <div class="hp-strip__divider" aria-hidden="true"></div>
-          <div class="hp-strip__item">
-            <dt class="hp-strip__label">How We Operate</dt>
-            <dd class="hp-strip__value">Independent — not factory-affiliated</dd>
-          </div>
-          <div class="hp-strip__divider" aria-hidden="true"></div>
-          <div class="hp-strip__item">
-            <dt class="hp-strip__label">Response Time</dt>
-            <dd class="hp-strip__value">Within one business day</dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-
-
-    <!-- ═══════════════ CHALLENGE ═══════════════ -->
-    <section class="pack" id="pack">
-  <h2>Seal it and send it</h2>
-  <p>Your choices are on the label. Add who you are and how many you need.</p>
-  <div class="box">
-    <div class="fold" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="flap flap--l" aria-hidden="true"></div><div class="flap flap--r" aria-hidden="true"></div>
-    <div class="tape" aria-hidden="true">JOURNEY TRADES</div>
-    <form class="label" action="https://formsubmit.co/journeytradesbusiness@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New Sourcing Brief — Journey Trades"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://journey-trades-pi.vercel.app/thank-you"><input type="hidden" name="Sourcing Brief" value=""><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <p>To: Journey Trades, Sargodha<b data-out></b></p>
-      <label>Your name<input name="Name" required autocomplete="name"></label><label>Email<input type="email" name="Email" required autocomplete="email"></label><label>How many?<input name="Approximate Order Size" placeholder="e.g. 3,000 pieces"></label><label>Anything else?<input name="Notes"></label><button type="submit">Seal and send</button>
-      <p role="status"></p>
-    </form>
-  </div>
-</section>
-<section class="hp-challenge" aria-labelledby="hp-challenge-heading">
-      <div class="container">
-        <div class="hp-challenge__layout">
-
-          <div class="hp-challenge__editorial">
-            <span class="hp-eyebrow">The challenge</span>
-            <h2 class="hp-challenge__title" id="hp-challenge-heading">
-              Sourcing from Pakistan without someone on the ground is high-risk.
-            </h2>
-            <p class="hp-challenge__body">
-              You can't walk the factory floor from abroad. Suppliers overstate capacity, understate lead times, and sometimes deliver production that bears no resemblance to the samples they sent.
-            </p>
-            <p class="hp-challenge__body">
-              Journey Trades operates as your eyes and hands in Pakistan — visiting facilities, verifying documents, coordinating samples, and escalating problems before they become expensive mistakes.
-            </p>
-            <a href="/about" class="hp-challenge__link">How we work <span aria-hidden="true">→</span></a>
-          </div>
-
-          <div class="hp-challenge__pains">
-            <p class="hp-challenge__pains-intro">What buyers tell us before they start:</p>
-            <ol class="hp-challenge__list">
-              <li class="hp-challenge__pain">"I don't know which factories are actually reliable."</li>
-              <li class="hp-challenge__pain">"Nobody's checking on things between orders."</li>
-              <li class="hp-challenge__pain">"I'm getting quotes, but no accountability."</li>
-              <li class="hp-challenge__pain">"I've been burned by a cold contact before."</li>
-              <li class="hp-challenge__pain">"I need a local point of contact — not another exporter."</li>
-            </ol>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ SERVICES ═══════════════ -->
-    <section id="services-start" class="hp-services" aria-labelledby="hp-services-heading">
-      <div class="container">
-
-        <div class="hp-services__header">
-          <span class="hp-eyebrow">What we do</span>
-          <h2 class="hp-services__title" id="hp-services-heading">Six services. One team in Pakistan.</h2>
-        </div>
-
-        <div class="hp-services__grid">
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">01</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Supplier Discovery</h3>
-              <p class="hp-svc__desc">We identify and shortlist manufacturers that match your product, quality, and capacity requirements — drawing on our network and independent research.</p>
-            </div>
-          </article>
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">02</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Factory Verification</h3>
-              <p class="hp-svc__desc">We visit, document, and assess every supplier before you're introduced to them. You receive a written report with photographs and our assessment.</p>
-            </div>
-          </article>
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">03</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Sampling Coordination</h3>
-              <p class="hp-svc__desc">We manage the full sample cycle: briefing the factory, tracking timelines, testing quality on arrival, and shipping to you with a written assessment.</p>
-            </div>
-          </article>
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">04</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Supplier Communication Support</h3>
-              <p class="hp-svc__desc">We handle all day-to-day communication with your Pakistan suppliers — chasing, escalating, and translating operational details into clear updates for you.</p>
-            </div>
-          </article>
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">05</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Factory Visits &amp; Reporting</h3>
-              <p class="hp-svc__desc">We inspect production at key stages and report directly to you — with photographic evidence and a clear pass/fail assessment against your specification.</p>
-            </div>
-          </article>
-
-          <article class="hp-svc fade-up">
-            <span class="hp-svc__num" aria-hidden="true">06</span>
-            <div class="hp-svc__body">
-              <h3 class="hp-svc__name">Custom Sourcing Projects</h3>
-              <p class="hp-svc__desc">We take on complex sourcing briefs that require market research, category mapping, or multi-supplier coordination — scoped and priced before any commitment is made.</p>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="hp-services__cta">
-          <a href="/services" class="btn btn--outline">View Full Service Details</a>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ PROCESS ═══════════════ -->
-    <section class="hp-process" aria-labelledby="hp-process-heading">
-      <div class="hp-process__grain" aria-hidden="true"></div>
-      <div class="container">
-
-        <div class="hp-process__header">
-          <span class="hp-eyebrow hp-eyebrow--light">How it works</span>
-          <h2 class="hp-process__title" id="hp-process-heading">From brief to coordinated supplier — four steps.</h2>
-        </div>
-
-        <div class="hp-process__steps">
-
-          <div class="hp-step">
-            <span class="hp-step__num" aria-hidden="true">01</span>
-            <div class="hp-step__connector" aria-hidden="true"></div>
-            <h3 class="hp-step__name">Submit Your Brief</h3>
-            <p class="hp-step__desc">Tell us what you need: product type, specifications, target quantity, and any constraints on timing or certification.</p>
-          </div>
-
-          <div class="hp-step">
-            <span class="hp-step__num" aria-hidden="true">02</span>
-            <div class="hp-step__connector" aria-hidden="true"></div>
-            <h3 class="hp-step__name">We Identify Candidates</h3>
-            <p class="hp-step__desc">We research and shortlist factories from our established network and independent market research — no cold calls, no generic directories.</p>
-          </div>
-
-          <div class="hp-step">
-            <span class="hp-step__num" aria-hidden="true">03</span>
-            <div class="hp-step__connector" aria-hidden="true"></div>
-            <h3 class="hp-step__name">We Verify On-Site</h3>
-            <p class="hp-step__desc">We visit shortlisted factories, assess their capabilities, photograph the facility, and deliver a documented verification report.</p>
-          </div>
-
-          <div class="hp-step">
-            <span class="hp-step__num" aria-hidden="true">04</span>
-            <div class="hp-step__connector hp-step__connector--last" aria-hidden="true"></div>
-            <h3 class="hp-step__name">You Move Forward</h3>
-            <p class="hp-step__desc">Once you select a supplier, we stay engaged — managing communication, sample rounds, and production oversight on your behalf.</p>
-          </div>
-
-        </div>
-
-        <div class="hp-process__cta">
-          <a href="/contact#brief" class="btn btn--brass">Start With Your Brief</a>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ MARKETS ═══════════════ -->
-    <section class="hp-markets" aria-labelledby="hp-markets-heading">
-      <div class="container">
-
-        <div class="hp-markets__header">
-          <span class="hp-eyebrow">Where our buyers are based</span>
-          <h2 class="hp-markets__title" id="hp-markets-heading">International buyers across six markets.</h2>
-          <p class="hp-markets__sub">We work with purchasing teams, importers, brands, and retailers based in North America, Europe, and the Gulf. No physical visit to Pakistan required to start.</p>
-        </div>
-
-        <div class="hp-markets__countries">
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇺🇸</span><span class="hp-country__name">United States</span></span>
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇬🇧</span><span class="hp-country__name">United Kingdom</span></span>
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇩🇪</span><span class="hp-country__name">Germany</span></span>
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇳🇱</span><span class="hp-country__name">Netherlands</span></span>
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇪🇸</span><span class="hp-country__name">Spain</span></span>
-          <span class="hp-country"><span class="hp-country__flag" aria-hidden="true">🇦🇪</span><span class="hp-country__name">UAE</span></span>
-        </div>
-
-        <p class="hp-markets__note">Buyers from other countries are welcome — the six above reflect our current client base.</p>
-
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ VERIFICATION ═══════════════ -->
-    <section class="hp-verify" aria-labelledby="hp-verify-heading">
-      <div class="container">
-        <div class="hp-verify__layout">
-
-          <div class="hp-verify__intro">
-            <span class="hp-eyebrow">Due diligence</span>
-            <h2 class="hp-verify__title" id="hp-verify-heading">What we check before recommending a supplier.</h2>
-            <p class="hp-verify__body">Every supplier we recommend has been through a structured on-the-ground assessment. We don't shortlist factories on reputation or directory listings alone.</p>
-            <!-- Swap for your own supplier-visit or sample-check photo when you have one. -->
-            <div class="hp-verify__image"><img src="assets/images/sample-check.jpg" alt="Calibration weights on a digital scale" width="678" height="424" loading="lazy"></div>
-            <p class="shot-note">Illustrative photo</p>
-          </div>
-
-          <div class="hp-verify__steps">
-
-            <div class="hp-vstep">
-              <span class="hp-vstep__num">01</span>
-              <div class="hp-vstep__body">
-                <h3 class="hp-vstep__name">Initial Capability Review</h3>
-                <p class="hp-vstep__desc">We assess production capacity, minimum orders, and product range before scheduling any on-site visit.</p>
-              </div>
-            </div>
-
-            <div class="hp-vstep">
-              <span class="hp-vstep__num">02</span>
-              <div class="hp-vstep__body">
-                <h3 class="hp-vstep__name">Document &amp; Registration Check</h3>
-                <p class="hp-vstep__desc">We verify business registration, trade memberships, and any certifications the factory holds or claims.</p>
-              </div>
-            </div>
-
-            <div class="hp-vstep">
-              <span class="hp-vstep__num">03</span>
-              <div class="hp-vstep__body">
-                <h3 class="hp-vstep__name">On-Site Factory Visit</h3>
-                <p class="hp-vstep__desc">We visit the facility in person — photographing equipment, production areas, worker conditions, and storage.</p>
-              </div>
-            </div>
-
-            <div class="hp-vstep">
-              <span class="hp-vstep__num">04</span>
-              <div class="hp-vstep__body">
-                <h3 class="hp-vstep__name">Sample &amp; Quality Evaluation</h3>
-                <p class="hp-vstep__desc">We test samples against your brief and check the raw materials before anything is forwarded to you, flagging problems at source.</p>
-              </div>
-            </div>
-
-            <div class="hp-vstep">
-              <span class="hp-vstep__num">05</span>
-              <div class="hp-vstep__body">
-                <h3 class="hp-vstep__name">Reference Check</h3>
-                <p class="hp-vstep__desc">Where possible, we speak with other buyers who have worked with the supplier to validate their track record.</p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ FAQ ═══════════════ -->
-    <section class="hp-faq" aria-labelledby="hp-faq-heading">
-      <div class="container">
-
-        <div class="hp-faq__header">
-          <span class="hp-eyebrow">Common questions</span>
-          <h2 class="hp-faq__title" id="hp-faq-heading">What buyers ask before they start.</h2>
-        </div>
-
-        <div class="hp-faq__list">
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>Are you a factory, exporter, or sourcing agent?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>Neither. We're a sourcing partner — we don't manufacture or export goods. We work exclusively on behalf of the buyer, which means our recommendations stay independent of any factory relationship.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>What product categories do you cover?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>Textiles and home textiles — including fabrics, garments, bed linen, towels, curtains, and related categories. We don't cover non-textile products.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>How are you compensated?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>We charge service fees that are agreed in advance before any work begins. We don't accept commissions from suppliers, which keeps our assessments independent.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>Do you work with buyers from any country?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>Yes. Our current clients are in the USA, UK, Germany, Netherlands, Spain, and the UAE — but we work with buyers based anywhere internationally.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>How long does the sourcing process take?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>A supplier search typically takes two to four weeks. More involved projects — factory verification, sample rounds, custom sourcing — take longer, and we scope that clearly before you commit.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>Can you work with suppliers I've already identified?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>Yes. If you've found a supplier but need someone to visit, verify, or manage them on the ground in Pakistan, we can take that on as a standalone engagement.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>Do you require exclusivity or a long-term commitment?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>No. We scope each engagement individually. There's no retainer to start, and no obligation to continue beyond the agreed scope of work.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-item__q" aria-expanded="false">
-              <span>What happens if a supplier doesn't meet expectations?</span>
-              <span class="faq-item__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-item__a" style="height:0;overflow:hidden;">
-              <div class="faq-item__a-inner">
-                <p>We escalate directly and advocate on your behalf. If the issue can't be resolved, we document everything clearly and help you decide the next step — including identifying an alternative supplier if needed.</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="hp-faq__cta">
-          <a href="/faq" class="btn btn--outline">Read All FAQs</a>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ═══════════════ CTA ═══════════════ -->
-    <section class="hp-cta" aria-labelledby="hp-cta-heading">
-      <div class="hp-cta__grain" aria-hidden="true"></div>
-      <div class="container">
-        <div class="hp-cta__inner">
-          <span class="hp-eyebrow hp-eyebrow--light">Get started</span>
-          <h2 class="hp-cta__title" id="hp-cta-heading">Start sourcing from Pakistan.</h2>
-          <p class="hp-cta__sub">Send us a brief — product, quantity, and where you're sourcing now, if anywhere. One message is enough to get started.</p>
-          <div class="hp-cta__actions">
-            <a href="/contact#brief" class="btn btn--brass">Send Us Your Brief</a>
-            <a href="https://wa.me/923329604516" class="btn btn--outline-dark" target="_blank" rel="noopener">Message on WhatsApp</a>
-          </div>
-          <p class="hp-cta__contact">
-            Or email us directly:
-            <a href="mailto:journeytradesbusiness@gmail.com" class="hp-cta__email">journeytradesbusiness@gmail.com</a>
-          </p>
-        </div>
-      </div>
-    <table class="spec"><caption>Sample brief (example, not a real order)</caption><tr><th scope="row">Product</th><td>Bath towels</td></tr><tr><th scope="row">Composition</th><td>100% cotton</td></tr><tr><th scope="row">Weight</th><td>500 GSM</td></tr><tr><th scope="row">Quantity</th><td>3,000 pieces</td></tr><tr><th scope="row">Timing</th><td>12 weeks after sample approval</td></tr><tr><th scope="row">Your turn</th><td><a href="/contact#brief">Send your brief</a></td></tr></table>
-</section>
-
-  </main>
+<section class="loom-hero"><canvas id="warps" aria-hidden="true"></canvas><div class="container loom-hero__grid"><div>
+<p class="loom-kicker">Pakistan Textiles · Sourcing & Supplier Development</p><h1 class="loom-title rv-lines"><span class="ln" style="--i:0"><span>Your sourcing office</span></span><span class="ln" style="--i:1"><span>on the ground</span></span><span class="ln" style="--i:2"><span>in <em>Pakistan.</em></span></span></h1><p class="loom-sub">Our team visits every supplier in person, tests samples, and helps you finalise the right manufacturer, so you can source from Pakistan without flying out or gambling on a cold contact.</p>
+<div class="loom-actions"><a class="btn-label btn-label--indigo" href="/contact#brief">Send us your brief</a><a class="btn-label" href="#how">See how it works</a></div>
+<p class="loom-trust"><span><b>✦</b> Sargodha, Punjab</span><span><b>✦</b> Textiles &amp; home textiles</span><span><b>✦</b> Independent</span></p></div>
+<div class="ticket" id="ticket"><span class="ticket__string" aria-hidden="true"></span><span class="ticket__hole" aria-hidden="true"></span><p class="ticket__id mono">JT / SAMPLE BRIEF</p><table class="ticket__table"><tr><th>Product</th><td data-type>Bath towels</td></tr><tr><th>Composition</th><td data-type>100% cotton</td></tr><tr><th>Weight</th><td data-type>500 GSM</td></tr><tr><th>Quantity</th><td data-type>3,000 pieces</td></tr><tr><th>Timing</th><td data-type>12 weeks after sample</td></tr></table><p class="ticket__cta mono"><a href="/contact#brief">Send yours →</a></p><span class="stamp">SAMPLE<br>ONLY</span></div></div></section>
+<div class="ticker" aria-hidden="true"><div class="ticker__track"><span>Supplier Discovery <b>✦</b></span><span>Factory Verification <b>✦</b></span><span>Sampling Coordination <b>✦</b></span><span>Supplier Communication Support <b>✦</b></span><span>Factory Visits & Reporting <b>✦</b></span><span>Custom Sourcing Projects <b>✦</b></span><span>Supplier Discovery <b>✦</b></span><span>Factory Verification <b>✦</b></span><span>Sampling Coordination <b>✦</b></span><span>Supplier Communication Support <b>✦</b></span><span>Factory Visits & Reporting <b>✦</b></span><span>Custom Sourcing Projects <b>✦</b></span></div></div>
+<div class="weave weave--natural weave--big" aria-hidden="true"></div>
+<section class="gap"><div class="container"><h2 class="rv">Sourcing from Pakistan without someone on the ground is high-risk.</h2><p class="gap__sub rv">You can't walk the factory floor from abroad. Suppliers overstate capacity, understate lead times, and sometimes deliver production that bears no resemblance to the samples they sent.</p><div class="gap__stage">
+<div class="gap__panel rv"><p class="gap__panel-title">What buyers tell us before they start:</p><p class="gap__panel-place">From abroad</p><span class="cargo" style="--r:-1.6deg">"I don't know which factories are actually reliable."</span><span class="cargo" style="--r:1.2deg">"Nobody's checking on things between orders."</span><span class="cargo" style="--r:-0.8deg">"I'm getting quotes, but no accountability."</span><span class="cargo" style="--r:1.8deg">"I've been burned by a cold contact before."</span><span class="cargo" style="--r:-1.2deg">"I need a local point of contact — not another exporter."</span></div><div class="gap__tear" aria-hidden="true"><span>THE GAP</span></div>
+<div class="gap__panel rv"><p class="gap__panel-title">Journey Trades operates as your eyes and hands in Pakistan — visiting facilities, verifying documents, coordinating samples, and escalating problems before they become expensive mistakes.</p><p class="gap__panel-place">On the ground</p><p class="floor-fact"><b>01</b>Initial Capability Review</p><p class="floor-fact"><b>02</b>Document & Registration Check</p><p class="floor-fact"><b>03</b>On-Site Factory Visit</p><p class="floor-fact"><b>04</b>Sample & Quality Evaluation</p><p class="floor-fact"><b>05</b>Reference Check</p></div></div></div></section>
+<section class="swatches"><div class="container"><div class="swatches__head"><h2 class="rv">Six services. One team in Pakistan.</h2><a class="btn-label" href="/services">View full service details</a></div><div class="stack"><article class="swatch" style="--i:0;--dye:var(--indigo);--tilt:-0.6deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 01</span><h3 class="swatch__name">Supplier Discovery</h3><p class="swatch__desc">We identify and shortlist manufacturers that match your product, quality, and capacity requirements — drawing on our network and independent research.</p></div><p class="swatch__meta">Journey Trades<b>Service 01 / 06</b>Textiles &amp; home textiles</p></article><article class="swatch" style="--i:1;--dye:var(--madder);--tilt:0.5deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 02</span><h3 class="swatch__name">Factory Verification</h3><p class="swatch__desc">We visit, document, and assess every supplier before you're introduced to them. You receive a written report with photographs and our assessment.</p></div><p class="swatch__meta">Journey Trades<b>Service 02 / 06</b>Textiles &amp; home textiles</p></article><article class="swatch" style="--i:2;--dye:var(--walnut);--tilt:-0.6deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 03</span><h3 class="swatch__name">Sampling Coordination</h3><p class="swatch__desc">We manage the full sample cycle: briefing the factory, tracking timelines, testing quality on arrival, and shipping to you with a written assessment.</p></div><p class="swatch__meta">Journey Trades<b>Service 03 / 06</b>Textiles &amp; home textiles</p></article><article class="swatch" style="--i:3;--dye:var(--brass);--tilt:0.5deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 04</span><h3 class="swatch__name">Supplier Communication Support</h3><p class="swatch__desc">We handle all day-to-day communication with your Pakistan suppliers — chasing, escalating, and translating operational details into clear updates for you.</p></div><p class="swatch__meta">Journey Trades<b>Service 04 / 06</b>Textiles &amp; home textiles</p></article><article class="swatch" style="--i:4;--dye:var(--logwood);--tilt:-0.6deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 05</span><h3 class="swatch__name">Factory Visits & Reporting</h3><p class="swatch__desc">We inspect production at key stages and report directly to you — with photographic evidence and a clear pass/fail assessment against your specification.</p></div><p class="swatch__meta">Journey Trades<b>Service 05 / 06</b>Textiles &amp; home textiles</p></article><article class="swatch" style="--i:5;--dye:var(--weld);--tilt:0.5deg"><div class="swatch__chip"></div><div><span class="swatch__num">No. 06</span><h3 class="swatch__name">Custom Sourcing Projects</h3><p class="swatch__desc">We take on complex sourcing briefs that require market research, category mapping, or multi-supplier coordination — scoped and priced before any commitment is made.</p></div><p class="swatch__meta">Journey Trades<b>Service 06 / 06</b>Textiles &amp; home textiles</p></article></div></div></section>
+<div class="weave weave--indigo" aria-hidden="true"></div>
+<section class="thread" id="how"><div class="container thread__layout"><div class="thread__rail"><div class="rail-line" aria-hidden="true"><i></i></div><h2>From brief to coordinated supplier — four steps.</h2></div><ol class="steps"><li class="step"><span class="step__knot">01</span><div><h3 class="step__name">Submit Your Brief</h3><p class="step__body">Tell us what you need: product type, specifications, target quantity, and any constraints on timing or certification.</p></div></li><li class="step"><span class="step__knot">02</span><div><h3 class="step__name">We Identify Candidates</h3><p class="step__body">We research and shortlist factories from our established network and independent market research — no cold calls, no generic directories.</p></div></li><li class="step"><span class="step__knot">03</span><div><h3 class="step__name">We Verify On-Site</h3><p class="step__body">We visit shortlisted factories, assess their capabilities, photograph the facility, and deliver a documented verification report.</p></div></li><li class="step"><span class="step__knot">04</span><div><h3 class="step__name">You Move Forward</h3><p class="step__body">Once you select a supplier, we stay engaged — managing communication, sample rounds, and production oversight on your behalf.</p></div></li></ol></div></section>
+<section class="notes"><div class="container"><h2 class="rv">What we check before recommending a supplier.</h2><p class="gap__sub rv">Every supplier we recommend has been through a structured on-the-ground assessment. We don't shortlist factories on reputation or directory listings alone.</p><div class="notes__scatter"><figure class="card-note rv" style="--r:-2.2deg"><div style="overflow:hidden"><img src="assets/images/weave-natural.jpg" alt="" loading="lazy"></div><figcaption><strong>Initial Capability Review.</strong> We assess production capacity, minimum orders, and product range before scheduling any on-site visit.<span class="log">CHECK 01 · ILLUSTRATIVE IMAGE</span></figcaption></figure><figure class="card-note rv" style="--r:1.6deg"><div style="overflow:hidden"><img src="assets/images/sample-check.jpg" alt="" loading="lazy"></div><figcaption><strong>Document & Registration Check.</strong> We verify business registration, trade memberships, and any certifications the factory holds or claims.<span class="log">CHECK 02 · ILLUSTRATIVE IMAGE</span></figcaption></figure><figure class="card-note rv" style="--r:-1deg"><div style="overflow:hidden"><img src="assets/images/weave-indigo.jpg" alt="" loading="lazy"></div><figcaption><strong>On-Site Factory Visit.</strong> We visit the facility in person — photographing equipment, production areas, worker conditions, and storage.<span class="log">CHECK 03 · ILLUSTRATIVE IMAGE</span></figcaption></figure><div class="card-note card-note--text rv" style="--r:2deg"><blockquote>Sample & Quality Evaluation</blockquote><cite>We test samples against your brief and check the raw materials before anything is forwarded to you, flagging problems at source.</cite></div><div class="card-note card-note--text rv" style="--r:-1.6deg"><blockquote>Reference Check</blockquote><cite>Where possible, we speak with other buyers who have worked with the supplier to validate their track record.</cite></div></div></div></section>
+<section class="vat"><div class="container"><p class="section-label">Where our buyers are based</p><h2 class="rv">International buyers across six markets.</h2><p class="rv">We work with purchasing teams, importers, brands, and retailers based in North America, Europe, and the Gulf. No physical visit to Pakistan required to start.</p><div class="vat__stats"><div class="vat__stat"><b class="count" data-to="6">6</b><span>services</span></div><div class="vat__stat"><b class="count" data-to="4">4</b><span>steps from brief to supplier</span></div><div class="vat__stat"><b class="count" data-to="5">5</b><span>checks before we recommend</span></div><div class="vat__stat"><b class="count" data-to="1">1</b><span>business day to reply</span></div></div><div class="patches"><span class="patch">🇺🇸 United States</span><span class="patch">🇬🇧 United Kingdom</span><span class="patch">🇩🇪 Germany</span><span class="patch">🇳🇱 Netherlands</span><span class="patch">🇪🇸 Spain</span><span class="patch">🇦🇪 UAE</span></div></div></section>
+<div class="weave weave--natural" aria-hidden="true"></div>
+<section class="faq-wrap hp-faq"><div class="container"><h2 class="rv">What buyers ask before they start.</h2><div class="hp-faq__list"><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>Are you a factory, exporter, or sourcing agent?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>Neither. We're a sourcing partner — we don't manufacture or export goods. We work exclusively on behalf of the buyer, which means our recommendations stay independent of any factory relationship.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>What product categories do you cover?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>Textiles and home textiles — including fabrics, garments, bed linen, towels, curtains, and related categories. We don't cover non-textile products.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>How are you compensated?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>We charge service fees that are agreed in advance before any work begins. We don't accept commissions from suppliers, which keeps our assessments independent.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>Do you work with buyers from any country?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>Yes. Our current clients are in the USA, UK, Germany, Netherlands, Spain, and the UAE — but we work with buyers based anywhere internationally.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>How long does the sourcing process take?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>A supplier search typically takes two to four weeks. More involved projects — factory verification, sample rounds, custom sourcing — take longer, and we scope that clearly before you commit.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>Can you work with suppliers I've already identified?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>Yes. If you've found a supplier but need someone to visit, verify, or manage them on the ground in Pakistan, we can take that on as a standalone engagement.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>Do you require exclusivity or a long-term commitment?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>No. We scope each engagement individually. There's no retainer to start, and no obligation to continue beyond the agreed scope of work.</p>
+</div>
+</div>
+</div><div class="faq-item">
+<button aria-expanded="false" class="faq-item__q">
+<span>What happens if a supplier doesn't meet expectations?</span>
+<span aria-hidden="true" class="faq-item__icon"></span>
+</button>
+<div class="faq-item__a" style="height:0;overflow:hidden;">
+<div class="faq-item__a-inner">
+<p>We escalate directly and advocate on your behalf. If the issue can't be resolved, we document everything clearly and help you decide the next step — including identifying an alternative supplier if needed.</p>
+</div>
+</div>
+</div></div><p style="margin-top:32px"><a class="btn-label" href="/faq">Read all FAQs</a></p></div></section>
+<section class="knot"><div class="container"><h2 class="rv">Start sourcing from <em>Pakistan.</em></h2><p class="rv">Send us a brief — product, quantity, and where you're sourcing now, if anywhere. One message is enough to get started.</p><div class="loom-actions" style="justify-content:center"><a class="btn-label btn-label--indigo" href="/contact#brief">Send us your brief</a><a class="btn-label" href="https://wa.me/923329604516">Message on WhatsApp</a></div><a class="knot__email" href="mailto:journeytradesbusiness@gmail.com">journeytradesbusiness@gmail.com</a></div></section>
+</main>
 
 
   <!-- ═══════════════ FOOTER ═══════════════ -->
@@ -598,10 +257,6 @@
 
   <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script src="js/fabric.js" defer></script>
-  <script src="js/magic.js" defer></script>
-  <script src="js/vendor/three.min.js" defer></script>
-  <script src="js/journey.js" defer></script>
-  <script src="js/pack.js" defer></script>
+  <script src="assets/js/loom.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,9 @@
+# Journey Trades
+
+> Independent textile and home textile sourcing agent based in Sargodha, Pakistan.
+
+## Pages
+- [Services](https://journey-trades-pi.vercel.app/services)
+- [How to source home textiles from Pakistan](https://journey-trades-pi.vercel.app/textile-sourcing-guide-pakistan)
+- [FAQ](https://journey-trades-pi.vercel.app/faq)
+- [Contact](https://journey-trades-pi.vercel.app/contact)

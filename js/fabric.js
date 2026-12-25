@@ -27,3 +27,11 @@
   addEventListener('resize', roll);
   roll();
 })();
+
+/* Lets page links work when index.html is opened straight from a folder */
+if (location.protocol === 'file:') {
+  document.querySelectorAll('a[href^="/"]').forEach(function (a) {
+    var m = a.getAttribute('href').match(/^\/([^?#]*)(.*)$/);
+    a.setAttribute('href', (m[1] || 'index') + '.html' + m[2]);
+  });
+}
